@@ -1,7 +1,7 @@
 Package: regexcite
 Title: Cool package to work with strings
 Version: 0.0.0.9000
-Authors@R: c(
+Authors@R:
     person(c("Oisin", "Mc Inerney", "oisinmcinerney2002@gmail.com"), "Mc Inerney", role = c("aut", "cre"))
   )
 Description: With this package you can split up strings.
